@@ -4,7 +4,7 @@ version = "1.0.0"
 authors = []
 
 [addresses]
-
+Madhu_addr="b5cd6affd0903af3ff40179ebe09d1ee7cab4e7751e64fc8eca4c48d650b0294"
 [dev-addresses]
 
 [dependencies.AptosFramework]
